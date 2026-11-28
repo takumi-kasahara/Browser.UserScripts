@@ -36,7 +36,7 @@ Project-specific coding rules are maintained in:
 - Names should be descriptive and indicate the site or functionality
 - Use Title Case for readability
 
-## When Adding New User Scripts
+## When adding new user scripts
 
 1. Create the script in `src/scripts/` with `.user.ts` extension
 2. Import utility modules from `src/modules/` as needed
