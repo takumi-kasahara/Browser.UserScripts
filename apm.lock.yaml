@@ -7,7 +7,7 @@ dependencies:
     materialization_repo_url: takumi-kasahara/Dotfiles
     name: userscripts
     host: github.com
-    resolved_commit: eddf9e9bb571e11bc52bc5104002280f36427614
+    resolved_commit: 9bb8ece3a18c2066827b4ecf8ab0f1369937b61d
     version: unknown
     virtual_path: .apm/skills/userscripts
     is_virtual: true
@@ -18,8 +18,8 @@ dependencies:
       - .agents/skills/userscripts/SKILL.md
     deployed_file_hashes:
       .agents/skills/userscripts/LICENSE: sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
-      .agents/skills/userscripts/SKILL.md: sha256:286018f1a9a91ddcf1e79cfd369a586ed44c9de41f6e03578b58ad141df0b56a
-    content_hash: sha256:9764bb66377b3e9abe8127bbe71baefe5be8aa2d5177c2b5be8f9d9600092f05
+      .agents/skills/userscripts/SKILL.md: sha256:54789b3433be51ebfb2c9c2f1e73f32827e97be16544cabb395e3b33e51ea723
+    content_hash: sha256:022710f58baff0c43ca1c0bf1a335a58726a6d15853ceb7e1b2a096d80ba9cfe
     carried_licenses:
       - path: LICENSE
         source: LICENSE
@@ -51,4 +51,4 @@ deployments:
     owners:
       - takumi-kasahara/dotfiles/.apm/skills/userscripts
     active_owner: takumi-kasahara/dotfiles/.apm/skills/userscripts
-    content_hash: sha256:286018f1a9a91ddcf1e79cfd369a586ed44c9de41f6e03578b58ad141df0b56a
+    content_hash: sha256:54789b3433be51ebfb2c9c2f1e73f32827e97be16544cabb395e3b33e51ea723
