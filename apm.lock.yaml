@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.39.1
+apm_version: 0.39.4
 manifest_targets:
   - copilot
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
     materialization_repo_url: takumi-kasahara/Dotfiles
     name: userscripts
     host: github.com
-    resolved_commit: 9bb8ece3a18c2066827b4ecf8ab0f1369937b61d
+    resolved_commit: a463b5aeb41bdf30548ec5e62cbd23f4141bd6db
     version: unknown
     virtual_path: .apm/skills/userscripts
     is_virtual: true
